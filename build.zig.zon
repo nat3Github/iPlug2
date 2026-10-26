@@ -9,8 +9,8 @@
             .hash = "N-V-__8AAFYlBQAX4DQPyzbSi1QOqIIK6BTEFr6lo0UOz6P8",
         },
         .vst3_pluginterfaces = .{
-            .url = "git+https://github.com/steinbergmedia/vst3_pluginterfaces?ref=v3.8.0_build_66#31d6eeba6daaa3e2a8bfbe3e7a90ca0b7fbfbc1c",
-            .hash = "N-V-__8AAOwnCAAbl_e2r_jKdxMJD4lcWh1pF6xWQHqCGguq",
+            .url = "git+https://github.com/nat3Github/vst3_pluginterfaces?ref=fix-iidequal-alignment#e7237ae2b57f61a6e04c718e9bd37aadaab434c6",
+            .hash = "N-V-__8AAHAnCADaVSUIr7mxFX9p9aU7KebiLBXfWDYx61pt",
         },
         .vst3_public_sdk = .{
             .url = "git+https://github.com/steinbergmedia/vst3_public_sdk?ref=v3.8.0_build_66#a3911a4615dabbfdfd9d181ee26b05c70c289a95",
