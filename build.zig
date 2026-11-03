@@ -21,7 +21,7 @@ pub fn flags(b: *std.Build, api: Api, extra: []const []const u8) []const []const
         "-DIPLUG_NO_IGRAPHICS",
         "-DRELEASE=1",
         "-DSAMPLE_TYPE_FLOAT",
-        "-fvisibility=default",
+        "-fvisibility=hidden",
         "-fPIC",
         "-fno-sanitize=all",
         "-fno-stack-protector",
@@ -89,7 +89,7 @@ fn addVst3Sdk(b: *std.Build, mod: *std.Build.Module, os: std.Target.Os.Tag) void
     _ = wf.addCopyDirectory(b.dependency("vst3_pluginterfaces", .{}).path(""), "pluginterfaces", .{});
     _ = wf.addCopyDirectory(b.dependency("vst3_public_sdk", .{}).path(""), "public.sdk", .{});
     const root = wf.getDirectory();
-    const sdk_flags: []const []const u8 = &.{ "-std=c++17", "-DRELEASE=1" };
+    const sdk_flags: []const []const u8 = &.{ "-std=c++17", "-DRELEASE=1", "-fvisibility=hidden" };
     mod.addIncludePath(root);
     mod.addCSourceFiles(.{ .root = root, .files = &vst3_sources, .flags = sdk_flags });
     switch (os) {
